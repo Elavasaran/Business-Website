@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+
+  --color-slate-50: #f8f9fa; /* Off White */
+  --color-slate-100: #f3f4f6; /* Soft Section Background */
+  --color-slate-200: #e5e7eb; /* Subtle Border */
+  --color-slate-350: #d1d5db; /* Border */
+  --color-slate-300: #d1d5db; /* Border */
+  --color-slate-400: #9ca3af;
+  --color-slate-500: #6b7280; /* Muted Text */
+  --color-slate-600: #4b5563; /* Secondary Text */
+  --color-slate-800: #111827; /* Primary Text */
+  --color-slate-900: #111827; /* Primary Text */
+
+  --color-navy-50: #f8f9fa;
+  --color-navy-100: #f3f4f6;
+  --color-navy-200: #e5e7eb;
+  --color-navy-300: #d1d5db;
+  --color-navy-400: #9ca3af;
+  --color-navy-500: #6b7280;
+  --color-navy-600: #4b5563;
+  --color-navy-700: #1f2937;
+  --color-navy-800: #172033; /* Dark Charcoal */
+  --color-navy-900: #111827; /* Dark Charcoal */
+  --color-navy-950: #0b1f3a; /* Deep Navy Blue */
+
+  --color-accent-teal: #ff6b00; /* Bright Orange CTA */
+  --color-accent-cyan: #e53935; /* Vivid Red Secondary Accent */
+  --color-accent-light: #ff8533; /* Accent light */
+  --color-accent-darkorange: #e05e00; /* Slightly darker orange for hover */
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-white text-slate-800 antialiased selection:bg-accent-teal selection:text-white overflow-x-hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold tracking-tight text-navy-950;
+  }
+}
+
+/* Custom Utilities */
+.glass-effect {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(229, 231, 235, 0.5);
+}
+
+.glass-dark {
+  background: rgba(11, 31, 58, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.gradient-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-navy-950 via-navy-800 to-accent-teal;
+}
+
+.gradient-text-light {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-white via-navy-100 to-accent-light;
+}
+
+.gradient-bg-primary {
+  background: linear-gradient(135deg, var(--color-navy-950) 0%, var(--color-navy-800) 50%, var(--color-navy-900) 100%);
+}
+
+.gradient-bg-soft {
+  background: linear-gradient(180deg, #ffffff 0%, #f8f9fa 100%);
+}
+
+.text-stroke {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.15);
+  color: transparent;
+}
