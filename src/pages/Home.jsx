@@ -121,7 +121,7 @@ const Home = () => {
               className="relative w-full max-w-lg aspect-square sm:aspect-[4/3] lg:aspect-square rounded-3xl overflow-hidden shadow-2xl border border-slate-200"
             >
               <img
-                src="/src/assets/hero_collaboration.png"
+                src="/hero_collaboration.png"
                 alt="Young Indian business professionals collaborating on work"
                 className="w-full h-full object-cover"
               />
@@ -271,7 +271,7 @@ const Home = () => {
               className="relative w-full max-w-lg aspect-[4/3] rounded-3xl overflow-hidden border border-navy-850 shadow-2xl"
             >
               <img
-                src="/src/assets/about_team.png"
+                src="/about_team.png"
                 alt="NR Ventures Team training session"
                 className="w-full h-full object-cover"
               />

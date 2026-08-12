@@ -78,7 +78,7 @@ const About = () => {
               className="relative w-full max-w-md aspect-[4/3] rounded-3xl overflow-hidden border border-navy-800 shadow-2xl"
             >
               <img
-                src="/src/assets/about_team.png"
+                src="/about_team.png"
                 alt="NR Ventures team photo"
                 className="w-full h-full object-cover"
               />

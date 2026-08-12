@@ -190,7 +190,7 @@ const TrainingGrowth = () => {
         {/* Visual Background */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/src/assets/training_growth.png"
+            src="/training_growth.png"
             alt="Professional training seminar growth"
             className="w-full h-full object-cover brightness-[0.22] saturate-50"
           />

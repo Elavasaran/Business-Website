@@ -151,7 +151,7 @@ const OurTeam = () => {
               className="relative w-full max-w-lg aspect-[4/3] rounded-3xl overflow-hidden border border-slate-100 shadow-2xl"
             >
               <img
-                src="/src/assets/team_collaboration.png"
+                src="/team_collaboration.png"
                 alt="NR Ventures Team smiling and collaborating"
                 className="w-full h-full object-cover"
               />
